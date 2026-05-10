@@ -1,0 +1,14 @@
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.csproj.AssemblyReference.cache
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.AddPartForm.resources
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.AddProductForm.resources
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.Form1.resources
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.ModifyPartForm.resources
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.ModifyProductForm.resources
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.Properties.Resources.resources
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.csproj.GenerateResource.cache
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.csproj.CoreCompileInputs.cache
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\bin\Debug\PAwinForms.exe.config
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\bin\Debug\PAwinForms.exe
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\bin\Debug\PAwinForms.pdb
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.exe
+C:\Users\logan\OneDrive\Desktop\SCHOOL\WinForm\Inventory Management System\PAwinForms\obj\Debug\PAwinForms.pdb
